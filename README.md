@@ -34,12 +34,6 @@ Each source file builds as a separate executable under `bin/taskN/`.
 Use `make clean` to remove executables. Some exercises expect input files or
 external commands; run them from an appropriate working directory.
 
-## Provenance and verification
-
-Imported from `26M0796.gz` (submission directory `26M0796_lab2`).
-The submitted C sources are unchanged. All 12 programs compile with Apple Clang;
-two existing compiler warnings remain. Runtime behavior has not been comprehensively tested.
-
 ## License
 
 Released under the [MIT License](LICENSE).
